@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 Version 1: Initial app - MAIN edit
+Version 1: Initial app - FEATURE edit
+login  feature added
